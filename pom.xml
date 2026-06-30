@@ -25,11 +25,11 @@
   <properties>
     <maven.compiler.release>25</maven.compiler.release>
     <jakartaee.api.version>10.0.0</jakartaee.api.version>
-    <surefire.version>3.5.2</surefire.version>
+    <surefire.version>3.6.0</surefire.version>
     <dependency.plugin.version>3.8.1</dependency.plugin.version>
-    <cargo.plugin.version>1.10.18</cargo.plugin.version>
-    <h2.version>2.3.232</h2.version>
-    <payara.version>6.2025.3</payara.version>
+    <cargo.plugin.version>1.10.27</cargo.plugin.version>
+    <h2.version>2.4.240</h2.version>
+    <payara.version>6.2025.11</payara.version>
     <payara.arquillian.adapter.version>3.1</payara.arquillian.adapter.version>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>    
   </properties>
@@ -41,14 +41,14 @@
       <dependency>
         <groupId>org.jboss.arquillian</groupId>
         <artifactId>arquillian-bom</artifactId>
-        <version>1.8.0.Final</version>
+        <version>1.10.2.Final</version>
         <scope>import</scope>
         <type>pom</type>
       </dependency>
       <dependency>
         <groupId>org.junit</groupId>
         <artifactId>junit-bom</artifactId>
-        <version>5.12.1</version>
+        <version>5.14.1</version>
         <type>pom</type>
         <scope>import</scope>
       </dependency>
@@ -65,18 +65,19 @@
     <dependency>
       <groupId>org.apache.commons</groupId>
       <artifactId>commons-lang3</artifactId>
+      <version>3.20.0</version>
     </dependency>
     <dependency>
       <groupId>org.primefaces</groupId>
       <artifactId>primefaces</artifactId>
-      <version>14.0.5</version>
+      <version>15.0.15</version>
       <classifier>jakarta</classifier>
     </dependency>
     <!-- We need a Jersey specific dependency for property name constants -->
     <dependency>
       <groupId>org.glassfish.jersey.core</groupId>
       <artifactId>jersey-server</artifactId>
-      <version>3.1.10</version>
+      <version>3.1.11</version>
       <scope>provided</scope>
     </dependency>    
     <!-- Test dependencies -->
@@ -88,12 +89,13 @@
     <dependency>
       <groupId>org.hamcrest</groupId>
       <artifactId>hamcrest</artifactId>
+      <version>3.0</version>
       <scope>test</scope>
     </dependency>
     <dependency>
       <groupId>org.assertj</groupId>
       <artifactId>assertj-core</artifactId>
-      <version>3.27.3</version>
+      <version>3.27.4</version>
       <scope>test</scope>
     </dependency>
     <!-- Arquillian dependencies -->
@@ -107,17 +109,20 @@
     <dependency>
       <groupId>org.jboss.shrinkwrap.resolver</groupId>
       <artifactId>shrinkwrap-resolver-impl-maven</artifactId>
+      <version>3.3.7</version>
       <scope>test</scope>
     </dependency>
     <dependency>
       <groupId>org.jboss.arquillian.protocol</groupId>
       <artifactId>arquillian-protocol-servlet-jakarta</artifactId>
+      <version>10.0.0.Final</version>
       <scope>test</scope>
     </dependency>
     <!-- Needed for Arquillian to log -->
     <dependency>
       <groupId>org.slf4j</groupId>
       <artifactId>slf4j-simple</artifactId>
+      <version>2.0.18</version>
       <scope>test</scope>
     </dependency>
   </dependencies>
@@ -235,7 +240,7 @@
         <dependency>
           <groupId>org.glassfish.jersey.inject</groupId>
           <artifactId>jersey-hk2</artifactId>
-          <version>3.1.10</version>
+          <version>3.1.11</version>
           <scope>test</scope>
         </dependency>
       </dependencies>
@@ -386,7 +391,7 @@
                 <artifactItem>
                   <groupId>org.postgresql</groupId>
                   <artifactId>postgresql</artifactId>
-                  <version>42.7.5</version>
+                  <version>42.7.11</version>
                   <overWrite>true</overWrite>
                   <outputDirectory>${project.build.directory}</outputDirectory>
                   <destFileName>postgresql.jar</destFileName>
@@ -412,13 +417,13 @@
         <dependency>
           <groupId>org.hsqldb</groupId>
           <artifactId>hsqldb</artifactId>
-          <version>2.7.3</version>
+          <version>2.7.4</version>
           <scope>provided</scope>
         </dependency>
         <dependency>
           <groupId>io.openliberty.arquillian</groupId>
           <artifactId>arquillian-liberty-managed-jakarta-junit5</artifactId>
-          <version>2.1.4</version>
+          <version>3.0.0</version>
           <type>pom</type>
           <scope>test</scope>
         </dependency>
@@ -429,7 +434,7 @@
           <plugin>
             <groupId>io.openliberty.tools</groupId>
             <artifactId>liberty-maven-plugin</artifactId>
-            <version>3.11.3</version>
+            <version>3.12.0</version>
             <configuration>
               <copyDependencies>
                 <dependencyGroup>
